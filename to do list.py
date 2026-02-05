@@ -6,7 +6,7 @@ def adding():
 
 def removing():
     try:
-        removing_task = int  (input("which number of the task do you want to remove: "))
+        removing_task = int (input("which number of the task do you want to remove: "))
         index = removing_task - 1
         removed = task.pop (index)
         print(f"Removed: {removed}")
